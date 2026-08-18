@@ -3,7 +3,7 @@ title: 'Getting Started with the GitHub Copilot app'
 description: 'Learn about the GitHub Copilot app, a desktop experience built for agent-native development. Understand its key features and who it''s for.'
 authors:
   - GitHub Copilot Learning Hub Team
-lastUpdated: 2026-08-07
+lastUpdated: 2026-08-18
 estimatedReadingTime: '8 minutes'
 tags:
   - copilot-app
@@ -216,6 +216,12 @@ open "ghapp://session/new?repo=owner/repo&mode=plan"
 - There is no deep link that directly opens an arbitrary local folder.
 - For local folders, use the app's **Add local folder** flow; if the folder is already a Git repository with a `github.com` remote, resolve that remote to `owner/repo` and use `session/new`.
 
+### Continue a Copilot CLI session in the app
+
+If you start work in the terminal and want to continue it in the desktop interface, run `/app` from the active Copilot CLI session. In Copilot CLI v1.0.79 or later, this opens the current session in the GitHub Copilot app with the correct folder, preserving your context instead of sending you to the app's Home view.
+
+This requires GitHub Copilot app 1.1.3 or later. It is useful when a terminal session grows into work that benefits from the app's visual timeline, canvases, or parallel-session controls.
+
 ### Understanding Session Workflow
 
 Here's what happens when you create a session:
@@ -288,6 +294,11 @@ Enable Agent Merge to automate routine PR workflows:
 3. Create a session to implement a feature
 4. When the PR is created, Agent Merge monitors it
 5. It runs CI, waits for reviews, addresses feedback, and merges when ready
+
+## Further Reading
+
+- [GitHub Copilot app](https://github.com/features/ai/github-app) - Download the desktop app and review its current capabilities.
+- [GitHub Copilot CLI changelog](https://github.com/github/copilot-cli/blob/main/changelog.md) - See the `/app` session handoff announcement in v1.0.79.
 
 ## Next Steps
 
