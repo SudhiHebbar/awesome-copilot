@@ -3,7 +3,7 @@ title: 'Getting Started with the GitHub Copilot app'
 description: 'Learn about the GitHub Copilot app, a desktop experience built for agent-native development. Understand its key features and who it''s for.'
 authors:
   - GitHub Copilot Learning Hub Team
-lastUpdated: 2026-08-07
+lastUpdated: 2026-08-19
 estimatedReadingTime: '8 minutes'
 tags:
   - copilot-app
@@ -161,6 +161,16 @@ Each session runs in its own worktree with its own isolated environment. You can
 
 The GitHub Copilot app supports URL deep links. This is useful when you want to open the app or start a session directly from your terminal workflow.
 
+#### Open the current CLI session in the app
+
+When a task starts in Copilot CLI but would benefit from the app's visual session view, run:
+
+```text
+/app
+```
+
+In Copilot CLI v1.0.79 and later, `/app` opens the **current session** in the GitHub Copilot app rather than the app home screen. This requires GitHub Copilot app v1.1.3 or later. Use it to move a terminal-led task into the app to inspect its timeline, continue steering it, or coordinate it with other sessions.
+
 Supported schemes:
 
 - `ghapp://` (canonical)
@@ -294,5 +304,6 @@ Enable Agent Merge to automate routine PR workflows:
 - **Set Up Your Repository**: [Copilot Configuration Basics](../copilot-configuration-basics/) — Add custom agents, skills, and instructions
 - **Understand Agent Skills**: [Creating Effective Skills](../creating-effective-skills/) — Build reusable task guidance
 - **Automate with Hooks**: [Automating with Hooks](../automating-with-hooks/) — Add guardrails to autonomous work
+- **Review CLI release notes**: [Copilot CLI changelog](https://github.com/github/copilot-cli/blob/main/changelog.md) — Track new commands and behavior changes
 
 ---
